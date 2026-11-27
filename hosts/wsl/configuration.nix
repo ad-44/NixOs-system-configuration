@@ -25,6 +25,8 @@
     base16Scheme = "${pkgs.base16-schemes}/share/themes/kanagawa.yaml";  
   };
   
+  nixpkgs.hostPlatform = "x86_64-linux";
+
   nix.settings.experimental-features = ["nix-command" "flakes"];
 
   # This value determines the NixOS release from which the default

@@ -1,7 +1,7 @@
 { pkgs, inputs, ... }:
 
 let
-  unstable = import inputs.nixpkgs-unstable {
+    unstable = import inputs.nixpkgs-unstable {
     system = pkgs.system;
     config.allowUnfree = true;
   };
@@ -24,13 +24,13 @@ in
     valent
     tor-browser
     synology-drive-client
-    tauon
   ];
 
     
   programs = {
     onlyoffice.enable = true;
     freetube.enable = true;
+    opencode.enable = true;
 
     mpv = {
       enable = true;

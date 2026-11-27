@@ -59,6 +59,8 @@
               extraSpecialArgs = {
                 inherit inputs;
               };
+
+              backupFileExtension = "backup";
             };
           }
 
@@ -74,8 +76,6 @@
           inherit inputs;
         };
 
-        system = "x86_64-linux";
-  
         modules = [
 	        ./hosts/wsl/configuration.nix
 
@@ -94,6 +94,8 @@
               extraSpecialArgs = {
                 inherit inputs;
               };
+
+              backupFileExtension = "backup";
             };
           }
 
